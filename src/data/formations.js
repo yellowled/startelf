@@ -1,0 +1,118 @@
+// x/y are percentages (0-100) for absolute positioning inside the pitch.
+// y=0 is the attacking end (top), y=100 is the goalkeeper's end (bottom).
+export const FORMATIONS = {
+  '4-4-2': [
+    { id: '442-tw', position: 'TW', x: 50, y: 92 },
+    { id: '442-lv', position: 'LV', x: 10, y: 72 },
+    { id: '442-iv-l', position: 'IV', x: 35, y: 72 },
+    { id: '442-iv-r', position: 'IV', x: 65, y: 72 },
+    { id: '442-rv', position: 'RV', x: 90, y: 72 },
+    { id: '442-la', position: 'LA', x: 12, y: 44 },
+    { id: '442-zm-l', position: 'ZM', x: 38, y: 46 },
+    { id: '442-zm-r', position: 'ZM', x: 62, y: 46 },
+    { id: '442-ra', position: 'RA', x: 88, y: 44 },
+    { id: '442-ms-l', position: 'MS', x: 38, y: 14 },
+    { id: '442-ms-r', position: 'MS', x: 62, y: 14 },
+  ],
+
+  '4-3-3': [
+    { id: '433-tw', position: 'TW', x: 50, y: 92 },
+    { id: '433-lv', position: 'LV', x: 10, y: 72 },
+    { id: '433-iv-l', position: 'IV', x: 35, y: 72 },
+    { id: '433-iv-r', position: 'IV', x: 65, y: 72 },
+    { id: '433-rv', position: 'RV', x: 90, y: 72 },
+    { id: '433-dm', position: 'DM', x: 50, y: 58 },
+    { id: '433-zm-l', position: 'ZM', x: 32, y: 46 },
+    { id: '433-zm-r', position: 'ZM', x: 68, y: 46 },
+    { id: '433-la', position: 'LA', x: 12, y: 16 },
+    { id: '433-ms', position: 'MS', x: 50, y: 10 },
+    { id: '433-ra', position: 'RA', x: 88, y: 16 },
+  ],
+
+  '4-2-3-1': [
+    { id: '4231-tw', position: 'TW', x: 50, y: 92 },
+    { id: '4231-lv', position: 'LV', x: 10, y: 72 },
+    { id: '4231-iv-l', position: 'IV', x: 35, y: 72 },
+    { id: '4231-iv-r', position: 'IV', x: 65, y: 72 },
+    { id: '4231-rv', position: 'RV', x: 90, y: 72 },
+    { id: '4231-dm-l', position: 'DM', x: 38, y: 56 },
+    { id: '4231-dm-r', position: 'DM', x: 62, y: 56 },
+    { id: '4231-la', position: 'LA', x: 14, y: 32 },
+    { id: '4231-om', position: 'OM', x: 50, y: 30 },
+    { id: '4231-ra', position: 'RA', x: 86, y: 32 },
+    { id: '4231-ms', position: 'MS', x: 50, y: 10 },
+  ],
+
+  '4-1-4-1': [
+    { id: '4141-tw', position: 'TW', x: 50, y: 92 },
+    { id: '4141-lv', position: 'LV', x: 10, y: 72 },
+    { id: '4141-iv-l', position: 'IV', x: 35, y: 72 },
+    { id: '4141-iv-r', position: 'IV', x: 65, y: 72 },
+    { id: '4141-rv', position: 'RV', x: 90, y: 72 },
+    { id: '4141-dm', position: 'DM', x: 50, y: 58 },
+    { id: '4141-la', position: 'LA', x: 12, y: 38 },
+    { id: '4141-zm-l', position: 'ZM', x: 38, y: 40 },
+    { id: '4141-zm-r', position: 'ZM', x: 62, y: 40 },
+    { id: '4141-ra', position: 'RA', x: 88, y: 38 },
+    { id: '4141-ms', position: 'MS', x: 50, y: 12 },
+  ],
+
+  '3-5-2': [
+    { id: '352-tw', position: 'TW', x: 50, y: 92 },
+    { id: '352-iv-l', position: 'IV', x: 25, y: 75 },
+    { id: '352-iv-c', position: 'IV', x: 50, y: 78 },
+    { id: '352-iv-r', position: 'IV', x: 75, y: 75 },
+    { id: '352-lv', position: 'LV', x: 8, y: 52 },
+    { id: '352-dm', position: 'DM', x: 50, y: 58 },
+    { id: '352-rv', position: 'RV', x: 92, y: 52 },
+    { id: '352-zm-l', position: 'ZM', x: 35, y: 44 },
+    { id: '352-zm-r', position: 'ZM', x: 65, y: 44 },
+    { id: '352-ms-l', position: 'MS', x: 38, y: 14 },
+    { id: '352-ms-r', position: 'MS', x: 62, y: 14 },
+  ],
+
+  '3-4-3': [
+    { id: '343-tw', position: 'TW', x: 50, y: 92 },
+    { id: '343-iv-l', position: 'IV', x: 25, y: 75 },
+    { id: '343-iv-c', position: 'IV', x: 50, y: 78 },
+    { id: '343-iv-r', position: 'IV', x: 75, y: 75 },
+    { id: '343-lv', position: 'LV', x: 10, y: 54 },
+    { id: '343-rv', position: 'RV', x: 90, y: 54 },
+    { id: '343-zm-l', position: 'ZM', x: 38, y: 44 },
+    { id: '343-zm-r', position: 'ZM', x: 62, y: 44 },
+    { id: '343-la', position: 'LA', x: 14, y: 16 },
+    { id: '343-ms', position: 'MS', x: 50, y: 10 },
+    { id: '343-ra', position: 'RA', x: 86, y: 16 },
+  ],
+
+  '5-3-2': [
+    { id: '532-tw', position: 'TW', x: 50, y: 92 },
+    { id: '532-iv-l', position: 'IV', x: 25, y: 75 },
+    { id: '532-iv-c', position: 'IV', x: 50, y: 78 },
+    { id: '532-iv-r', position: 'IV', x: 75, y: 75 },
+    { id: '532-lv', position: 'LV', x: 8, y: 64 },
+    { id: '532-rv', position: 'RV', x: 92, y: 64 },
+    { id: '532-dm', position: 'DM', x: 50, y: 52 },
+    { id: '532-zm-l', position: 'ZM', x: 32, y: 42 },
+    { id: '532-zm-r', position: 'ZM', x: 68, y: 42 },
+    { id: '532-ms-l', position: 'MS', x: 38, y: 14 },
+    { id: '532-ms-r', position: 'MS', x: 62, y: 14 },
+  ],
+
+  '4-4-1-1': [
+    { id: '4411-tw', position: 'TW', x: 50, y: 92 },
+    { id: '4411-lv', position: 'LV', x: 10, y: 72 },
+    { id: '4411-iv-l', position: 'IV', x: 35, y: 72 },
+    { id: '4411-iv-r', position: 'IV', x: 65, y: 72 },
+    { id: '4411-rv', position: 'RV', x: 90, y: 72 },
+    { id: '4411-la', position: 'LA', x: 12, y: 46 },
+    { id: '4411-zm-l', position: 'ZM', x: 38, y: 48 },
+    { id: '4411-zm-r', position: 'ZM', x: 62, y: 48 },
+    { id: '4411-ra', position: 'RA', x: 88, y: 46 },
+    { id: '4411-om', position: 'OM', x: 50, y: 28 },
+    { id: '4411-ms', position: 'MS', x: 50, y: 10 },
+  ],
+};
+
+export const FORMATION_NAMES = Object.keys(FORMATIONS);
+export const DEFAULT_FORMATION = FORMATION_NAMES[0];

@@ -1,0 +1,32 @@
+.pitch {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  background: repeating-linear-gradient(
+    to bottom,
+    var(--pitch-green) 0%,
+    var(--pitch-green) 10%,
+    var(--pitch-green-dark) 10%,
+    var(--pitch-green-dark) 20%
+  );
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+}
+
+.pitch-lines {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.pitch-lines__stroke {
+  fill: none;
+  stroke: var(--pitch-line);
+  stroke-width: 0.4;
+}
+
+.pitch-lines__spot {
+  fill: var(--pitch-line);
+}
